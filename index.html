@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Liam "Lumo" Devany | Software Engineer</title>
+
+  <meta
+    name="description"
+    content="Junior Full-Stack Software Engineer specializing in JavaScript, C#, Lua, game systems, and mod development."
+  />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <img
+        src="images/lumo-headshot.jpg"
+        alt="Photo of Liam Devany"
+        class="profile-photo"
+      />
+
+      <h1>Liam “Lumo” Devany</h1>
+
+      <p class="tagline">
+        Junior Full-Stack Software Engineer · Game Systems & Mod Development
+      </p>
+
+      <p class="hero-sub">
+        General Assembly Software Engineering Student · JavaScript · C# · Lua · Node.js
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn-primary">View My Work</a>
+        <a href="./assets/Liam-Devany-Resume.pdf" class="btn-secondary" target="_blank">
+          Resume
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section id="about" class="section">
+      <h2>About Me</h2>
+      <p>
+        I’m a junior full-stack software engineer focused on building interactive
+        web applications, backend APIs, and real game mods. I work comfortably
+        across the full stack—from frontend UI and game loops to backend logic,
+        debugging build systems, and managing Git workflows in Linux/WSL environments.
+      </p>
+      <p>
+        I’ve built browser-based JavaScript games, REST-style APIs, and gameplay-altering
+        mods for <strong>Mount & Blade II: Bannerlord</strong> (C#/.NET) and
+        <strong>Project Zomboid</strong> (Lua). I care deeply about clean logic,
+        finishing projects, and understanding why systems work.
+      </p>
+    </section>
+
+    <section id="tech" class="section">
+      <h2>Tech Stack</h2>
+
+      <div class="tech-grid">
+        <div class="card">
+          <h3>Languages</h3>
+          <ul>
+            <li>JavaScript</li>
+            <li>C#</li>
+            <li>Lua</li>
+            <li>HTML & CSS</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Backend & Databases</h3>
+          <ul>
+            <li>Node.js</li>
+            <li>Express</li>
+            <li>MongoDB</li>
+            <li>Mongoose</li>
+          </ul>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Systems</h3>
+          <ul>
+            <li>Git & GitHub</li>
+            <li>Linux / Ubuntu / WSL</li>
+            <li>VS Code</li>
+            <li>npm · JSON · XML</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section">
+      <h2>Projects</h2>
+
+      <div class="projects-grid">
+        <article class="card">
+          <h3>2D Jumping Game</h3>
+          <p>
+            A browser-based 2D game built with vanilla JavaScript and the DOM.
+            Features obstacle spawning, collision detection, pacing changes,
+            animations, and sound effects.
+          </p>
+          <p class="project-meta">
+            Tech: JavaScript · HTML · CSS
+          </p>
+
+          <a
+            class="project-link"
+            href="https://github.com/LIAMCDEVANY"
+            target="_blank"
+          >
+            GitHub Repo
+          </a>
+        </article>
+
+        <article class="card">
+          <h3>Bannerlord Mod – Family Origins</h3>
+          <p>
+            Gameplay mod for Mount & Blade II: Bannerlord using C# and .NET.
+            Worked with assemblies, XML configuration, DLLs, and mod load pipelines.
+          </p>
+          <p class="project-meta">
+            Tech: C# · .NET · XML
+          </p>
+
+          <a
+            class="project-link"
+            href="https://github.com/LIAMCDEVANY"
+            target="_blank"
+          >
+            GitHub Repo
+          </a>
+        </article>
+
+        <article class="card">
+          <h3>Project Zomboid Night Activity Mod</h3>
+          <p>
+            Lua-based mod that changes zombie behavior to remain indoors during the day
+            and become faster and more aggressive at night.
+          </p>
+          <p class="project-meta">
+            Tech: Lua · Project Zomboid API
+          </p>
+
+          <a
+            class="project-link"
+            href="https://github.com/LIAMCDEVANY"
+            target="_blank"
+          >
+            GitHub Repo
+          </a>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2>Contact</h2>
+
+      <p class="section-intro">
+        I’m currently seeking a paid software engineering internship or junior role.
+      </p>
+
+      <ul class="contact-list">
+        <li>
+          <strong>Email:</strong>
+          <a href="mailto:liamdevany@gmail.com">liamdevany@gmail.com</a>
+        </li>
+        <li>
+          <strong>GitHub:</strong>
+          <a href="https://github.com/LIAMCDEVANY" target="_blank">
+            github.com/LIAMCDEVANY
+          </a>
+        </li>
+        <li>
+          <strong>LinkedIn:</strong>
+          <a href="https://linkedin.com" target="_blank">
+            linkedin.com/in/your-link
+          </a>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p>&copy; <span id="year"></span> Liam Devany</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent =
+      new Date().getFullYear();
+  </script>
+</body>
+</html>
